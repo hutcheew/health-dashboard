@@ -13725,5 +13725,44 @@
       "load_tolerance": 1.0,
       "injury_penalty": 15.0
     }
+  },
+  {
+    "date": "2026-12-02",
+    "inputs": {
+      "resting_hr": 50,
+      "hrv": 32,
+      "sleep_score": 80,
+      "body_battery": 44,
+      "ran_today": false,
+      "last_run": {
+        "date": "2026-12-01",
+        "distance": 3.0,
+        "pace": 6.52,
+        "avg_hr": 125.0
+      },
+      "checkin_stiffness": null,
+      "checkin_first_steps_pain": null,
+      "checkin_post_run_pain": null,
+      "checkin_calf_raises": null,
+      "checkin_pain_before": null,
+      "checkin_pain_during": null,
+      "checkin_location": null,
+      "checkin_side": null,
+      "checkin_neurological": null,
+      "checkin_pain_returned": null
+    },
+    "scores": {
+      "readiness": 79,
+      "recovery": 57,
+      "achilles": 15.0,
+      "tissue_capacity": 1,
+      "monotony": 55,
+      "acr": 1.11
+    },
+    "injury_model_shadow": {
+      "state": "ACTIVE_INJURY",
+      "load_tolerance": 1.0,
+      "injury_penalty": 15.0
+    }
   }
 ]
