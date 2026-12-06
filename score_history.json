@@ -13885,16 +13885,16 @@
   {
     "date": "2026-12-06",
     "inputs": {
-      "resting_hr": null,
-      "hrv": null,
-      "sleep_score": null,
-      "body_battery": null,
-      "ran_today": false,
+      "resting_hr": 53,
+      "hrv": 31,
+      "sleep_score": 79,
+      "body_battery": 46,
+      "ran_today": true,
       "last_run": {
-        "date": "2026-12-05",
+        "date": "2026-12-06",
         "distance": 3.6,
-        "pace": 5.66,
-        "avg_hr": 138.0
+        "pace": 5.75,
+        "avg_hr": 140.0
       },
       "checkin_stiffness": null,
       "checkin_first_steps_pain": null,
@@ -13908,12 +13908,12 @@
       "checkin_pain_returned": null
     },
     "scores": {
-      "readiness": null,
-      "recovery": 49,
-      "achilles": 15.0,
+      "readiness": 53,
+      "recovery": 51,
+      "achilles": 25.0,
       "tissue_capacity": 1,
       "monotony": 55,
-      "acr": 1.04
+      "acr": 1.41
     },
     "injury_model_shadow": {
       "state": "ACTIVE_INJURY",
