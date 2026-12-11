@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated": "2026-12-10 11:16",
+  "generated": "2026-12-11 02:06",
   "runs": [
     {
       "activity": {
@@ -1586,9 +1586,9 @@
           "hr_drift_pct": null,
           "decoupling_pct": null,
           "efficiency_factor": null,
-          "training_load": 15,
-          "ctl": 16.4,
-          "atl": 7.7
+          "training_load": null,
+          "ctl": null,
+          "atl": null
         }
       },
       "measured": {
@@ -1635,9 +1635,9 @@
       },
       "load": {
         "elevation_gain_m": 24,
-        "training_load": 15,
-        "ctl": 16.4,
-        "atl": 7.7,
+        "training_load": null,
+        "ctl": null,
+        "atl": null,
         "calories": 252.0
       },
       "injury": {
