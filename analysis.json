@@ -1,7 +1,150 @@
 {
   "schema_version": "1.0",
-  "generated": "2026-12-12 12:19",
+  "generated": "2026-12-13 00:41",
   "runs": [
+    {
+      "activity": {
+        "activity_id": 25376466738,
+        "date": "2026-12-13",
+        "garmin_type": "running",
+        "derived": {
+          "avg_pace_sec_km": 351.6,
+          "gct_balance_symmetry_pp": null,
+          "hr_drift_pct": null,
+          "decoupling_pct": null,
+          "efficiency_factor": null,
+          "training_load": 18,
+          "ctl": 11.0,
+          "atl": 6.3
+        }
+      },
+      "measured": {
+        "distance_km": 3.6,
+        "duration_min": 21.4,
+        "moving_duration_min": 21.3,
+        "avg_pace_min_km": 5.86,
+        "max_pace_min_km": 2.95,
+        "avg_hr": 145.0,
+        "max_hr": 178.0,
+        "calories": 262.0,
+        "elevation_gain_m": 22,
+        "avg_temperature_c": null,
+        "avg_gct_ms": null,
+        "gct_balance_left_pct": null,
+        "avg_cadence_spm": 172,
+        "avg_stride_cm": 98.25,
+        "avg_power_w": null,
+        "max_power_w": 548.0,
+        "aerobic_te": 2.9000000953674316,
+        "anaerobic_te": 1.7000000476837158
+      },
+      "cardio": {
+        "avg_hr": 145.0,
+        "max_hr": 178.0,
+        "hr_drift_pct": null,
+        "decoupling_pct": null,
+        "aerobic_te": 2.9000000953674316,
+        "anaerobic_te": 1.7000000476837158
+      },
+      "mechanics": {
+        "avg_gct_ms": null,
+        "gct_change_ms": null,
+        "gct_balance_left_pct": null,
+        "balance_symmetry_pp": null,
+        "avg_cadence_spm": 172,
+        "avg_stride_cm": 98.25,
+        "stride_change_cm": null
+      },
+      "power": {
+        "avg_power_w": null,
+        "max_power_w": 548.0,
+        "power_cv_pct": null
+      },
+      "load": {
+        "elevation_gain_m": 22,
+        "training_load": 18,
+        "ctl": 11.0,
+        "atl": 6.3,
+        "calories": 262.0
+      },
+      "injury": {
+        "pain_before": null,
+        "pain_stiffness": null,
+        "pain_first_steps": null,
+        "pain_post_run": null,
+        "pain_during": null,
+        "location": null,
+        "side": null,
+        "neurological_symptoms": null,
+        "calf_raises_done": null,
+        "has_checkin": false
+      },
+      "journal": {
+        "rpe": null,
+        "feel": null,
+        "pain": null,
+        "mood_before": null,
+        "mood_after": null,
+        "sleep_hours": null,
+        "food_before": null,
+        "nutrition_during": null,
+        "aches": null,
+        "weather_notes": null,
+        "feel_notes": null,
+        "worked": null,
+        "change": null,
+        "tags": [],
+        "has_entry": false
+      },
+      "session_type": {
+        "label": "fartlek",
+        "confidence": 0.5,
+        "reason": "moderate lap pace variance (CV 0.13)"
+      },
+      "measurement_quality": {
+        "session_classification": {
+          "value": "fartlek",
+          "confidence": 0.5,
+          "reason": "moderate lap pace variance (CV 0.13)"
+        },
+        "mechanics_change": {
+          "value": null,
+          "valid": false,
+          "confidence": 0.0,
+          "reason": "Per-lap stream analysis not yet run for this activity"
+        },
+        "power_cv": {
+          "value": null,
+          "valid": false,
+          "confidence": 0.0,
+          "reason": "Lap-level power not available for this activity"
+        }
+      },
+      "measurement_quality_derived": {
+        "hr_drift_pct": {
+          "value": null,
+          "valid": false,
+          "confidence": 0.35,
+          "reason": "Non-steady-state session \u2014 aggregate drift is dominated by rep/recovery swings"
+        },
+        "decoupling_pct": {
+          "value": null,
+          "valid": false,
+          "confidence": 0.35,
+          "reason": "Non-steady-state session \u2014 aggregate drift is dominated by rep/recovery swings"
+        },
+        "efficiency_factor": {
+          "value": null,
+          "valid": false,
+          "confidence": 0.35,
+          "reason": "Non-steady-state session \u2014 aggregate drift is dominated by rep/recovery swings"
+        }
+      },
+      "interpretation": {
+        "note": "Drop in stride + rise in GCT = mechanical fatigue accumulation; balance drifting from 50% = side compensation. See dashboard.",
+        "needs_review": false
+      }
+    },
     {
       "activity": {
         "activity_id": 25327272217,
@@ -5403,149 +5546,6 @@
           "value": "hill",
           "confidence": 0.7,
           "reason": "elevation 95m over 8.0km (>119m/10km)"
-        },
-        "mechanics_change": {
-          "value": null,
-          "valid": false,
-          "confidence": 0.0,
-          "reason": "Per-lap stream analysis not yet run for this activity"
-        },
-        "power_cv": {
-          "value": null,
-          "valid": false,
-          "confidence": 0.0,
-          "reason": "Lap-level power not available for this activity"
-        }
-      },
-      "measurement_quality_derived": {
-        "hr_drift_pct": {
-          "value": null,
-          "valid": false,
-          "confidence": 0.35,
-          "reason": "Non-steady-state session \u2014 aggregate drift is dominated by rep/recovery swings"
-        },
-        "decoupling_pct": {
-          "value": null,
-          "valid": false,
-          "confidence": 0.35,
-          "reason": "Non-steady-state session \u2014 aggregate drift is dominated by rep/recovery swings"
-        },
-        "efficiency_factor": {
-          "value": null,
-          "valid": false,
-          "confidence": 0.35,
-          "reason": "Non-steady-state session \u2014 aggregate drift is dominated by rep/recovery swings"
-        }
-      },
-      "interpretation": {
-        "note": "Drop in stride + rise in GCT = mechanical fatigue accumulation; balance drifting from 50% = side compensation. See dashboard.",
-        "needs_review": false
-      }
-    },
-    {
-      "activity": {
-        "activity_id": 24326255384,
-        "date": "2026-09-12",
-        "garmin_type": "running",
-        "derived": {
-          "avg_pace_sec_km": 317.4,
-          "gct_balance_symmetry_pp": null,
-          "hr_drift_pct": null,
-          "decoupling_pct": null,
-          "efficiency_factor": null,
-          "training_load": null,
-          "ctl": null,
-          "atl": null
-        }
-      },
-      "measured": {
-        "distance_km": 23.0,
-        "duration_min": 121.6,
-        "moving_duration_min": 121.4,
-        "avg_pace_min_km": 5.29,
-        "max_pace_min_km": 4.49,
-        "avg_hr": 153.0,
-        "max_hr": 177.0,
-        "calories": 1615.0,
-        "elevation_gain_m": 141,
-        "avg_temperature_c": null,
-        "avg_gct_ms": null,
-        "gct_balance_left_pct": null,
-        "avg_cadence_spm": 188,
-        "avg_stride_cm": 100.67000122070313,
-        "avg_power_w": null,
-        "max_power_w": 486.0,
-        "aerobic_te": 5.0,
-        "anaerobic_te": 0.0
-      },
-      "cardio": {
-        "avg_hr": 153.0,
-        "max_hr": 177.0,
-        "hr_drift_pct": null,
-        "decoupling_pct": null,
-        "aerobic_te": 5.0,
-        "anaerobic_te": 0.0
-      },
-      "mechanics": {
-        "avg_gct_ms": null,
-        "gct_change_ms": null,
-        "gct_balance_left_pct": null,
-        "balance_symmetry_pp": null,
-        "avg_cadence_spm": 188,
-        "avg_stride_cm": 100.67000122070313,
-        "stride_change_cm": null
-      },
-      "power": {
-        "avg_power_w": null,
-        "max_power_w": 486.0,
-        "power_cv_pct": null
-      },
-      "load": {
-        "elevation_gain_m": 141,
-        "training_load": null,
-        "ctl": null,
-        "atl": null,
-        "calories": 1615.0
-      },
-      "injury": {
-        "pain_before": null,
-        "pain_stiffness": null,
-        "pain_first_steps": null,
-        "pain_post_run": null,
-        "pain_during": null,
-        "location": null,
-        "side": null,
-        "neurological_symptoms": null,
-        "calf_raises_done": null,
-        "has_checkin": false
-      },
-      "journal": {
-        "rpe": null,
-        "feel": null,
-        "pain": null,
-        "mood_before": null,
-        "mood_after": null,
-        "sleep_hours": null,
-        "food_before": null,
-        "nutrition_during": null,
-        "aches": null,
-        "weather_notes": null,
-        "feel_notes": null,
-        "worked": null,
-        "change": null,
-        "tags": [],
-        "has_entry": false
-      },
-      "session_type": {
-        "label": "fartlek",
-        "confidence": 0.5,
-        "reason": "moderate lap pace variance (CV 0.10)"
-      },
-      "measurement_quality": {
-        "session_classification": {
-          "value": "fartlek",
-          "confidence": 0.5,
-          "reason": "moderate lap pace variance (CV 0.10)"
         },
         "mechanics_change": {
           "value": null,
