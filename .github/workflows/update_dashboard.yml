@@ -69,11 +69,12 @@ jobs:
         if: steps.gate.outputs.run == 'true'
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.13'
       - name: Install dependencies
         if: steps.gate.outputs.run == 'true'
         run: |
-          pip install garminconnect withings-api requests python-dotenv PyNaCl numpy
+          pip install -U garminconnect withings-api requests python-dotenv PyNaCl numpy
+          pip show garminconnect | grep Version
       - name: Write token files
         if: steps.gate.outputs.run == 'true'
         env:
