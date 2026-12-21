@@ -14431,10 +14431,10 @@
   {
     "date": "2026-12-21",
     "inputs": {
-      "resting_hr": 52,
-      "hrv": null,
-      "sleep_score": null,
-      "body_battery": 62,
+      "resting_hr": 50,
+      "hrv": 31,
+      "sleep_score": 80,
+      "body_battery": 85,
       "ran_today": false,
       "last_run": {
         "date": "2026-12-19",
@@ -14454,8 +14454,8 @@
       "checkin_pain_returned": null
     },
     "scores": {
-      "readiness": null,
-      "recovery": 53,
+      "readiness": 79,
+      "recovery": 56,
       "achilles": 25.0,
       "tissue_capacity": 6,
       "monotony": 46,
